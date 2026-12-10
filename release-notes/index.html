@@ -776,6 +776,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#040-alpha" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0.4.0-alpha
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#030-alpha" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1205,6 +1216,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#040-alpha" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0.4.0-alpha
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#030-alpha" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1564,6 +1586,31 @@
 
 <h1 id="release-notes">Release notes</h1>
 <p>Newest first.</p>
+<h2 id="040-alpha">0.4.0-alpha</h2>
+<p><strong>The Void Hub Update</strong>
+The Void is no longer an empty place you pay eleven nether stars to reach. It is now a hub: a floating island of your own that grows a bridge to every world you finish, and that you can share with friends. Worlds from 0.3.0-alpha keep working, but back them up as always.</p>
+<p><strong>Important: the old Void is closing</strong>
+- The old Void dimension will be removed in the release after this one. Move your loot and blocks out of it and back to the Overworld now. Anything still there when it closes will be lost, and players standing in it will be sent to the Overworld.
+- No new portals to the old Void can be made. Portals you already have keep working until then.</p>
+<p><strong>Added</strong></p>
+<ul>
+<li>The Void Hub: craft hub portal frames (crying obsidian and polished blackstone bricks, 4 at a time) and a hub portal igniter (nether star, dragon's breath, crying obsidian), then build and light the portal in the Overworld. It leads to your own floating island. You can't build or break anything in the hub, and nothing there can hurt you: fall off and you are put back on your island.</li>
+<li>Your island grows a bridge with a branch and a door for every world you have finished in a row. The door to the Starlit Sands is there from the start.</li>
+<li>Groups: play with friends on one shared island with <code>/uncharted_worlds_groups</code> (create, invite, accept, leave, kick, promote, demote, makeleader, disband, info). Invites reach offline players at their next login. A group island is as big as its furthest member's. Leave a group and you are back on your own island, with everything intact.</li>
+<li>A world is finished once all its main bosses are down. You see a title the moment that happens, and the Between tear to the next world only opens for players who finished it and hold its key. If the tear is shut, it tells you which bosses are still missing.</li>
+<li>Each portal takes you home to the last portal you came through. If it was broken, a new one is built beside it.</li>
+<li>Boss fights are fairer: when the arena seals, everyone inside gets the credit, even if they die. Nobody can walk, pearl or shoot in from outside. Log out mid-fight and you come back at the arena's entrance. After a boss falls, its site rests for 2 minutes.</li>
+<li>Clear Night (early): a rare silver-moon night in the Cursed Kingdom that lights the land up.</li>
+<li>For server admins: <code>/uncharted_worlds flags &lt;player&gt; list|grant|revoke</code> to fix a player's progress, also for offline players. There is also a <code>config/uncharted_worlds/flags.txt</code> file you can type changes into while the server runs. Island spacing is set in <code>config/uncharted_worlds-hub.toml</code>.</li>
+</ul>
+<p><strong>Changed</strong></p>
+<ul>
+<li>The Scarecrow Field is only in the Cursed Kingdom's first ring now. An extra field left in the second ring of older worlds is taken down once.</li>
+<li>The Waves: potions drop at the end of each wave. Cold: you only freeze at a bigger cold deficit.</li>
+<li>Tamed pets are kept out of the Unmade Edge.</li>
+</ul>
+<p><strong>Early, still being tuned</strong>
+- The Waves with more than one player, the boss trials' balance, and the Antlered Shepherd have had little play testing. Tell us what feels off.</p>
 <h2 id="030-alpha">0.3.0-alpha</h2>
 <p><strong>The Trials and Waves Update</strong>
 Beaten a world's final boss? Now you can fight it again, harder. And the Cursed Kingdom's lowlands have something new for every visit: old barns that hold off wave after wave of the kingdom's monsters, and wild boars you can break in and ride. Worlds from 0.2.2-alpha keep working, but back them up as always.</p>
